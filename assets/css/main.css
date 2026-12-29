@@ -3609,3 +3609,16 @@ input, select, textarea {
 			}
 
 		}
+
+/* Hexagon headshot */
+#intro .logo:before {
+	display: none;
+}
+
+#intro .logo img {
+	width: 4em;
+	height: 4.5em;
+	margin: 0;
+	object-fit: cover;
+	clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
